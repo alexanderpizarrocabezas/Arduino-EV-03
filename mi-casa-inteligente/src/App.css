@@ -1,0 +1,213 @@
+
+
+/* CONFIGURACIÓN GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.app {
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* ENCABEZADO */
+.encabezado {
+  background: linear-gradient(135deg, #0f172a, #1e40af);
+  color: white;
+  padding: 30px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.encabezado h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.encabezado p {
+  color: #cbd5e1;
+  font-size: 15px;
+}
+
+.estado {
+  background: #334155;
+  padding: 12px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+  max-width: 1100px;
+  margin: 35px auto;
+}
+
+/* RESUMEN */
+.resumen {
+  margin-bottom: 30px;
+}
+
+.resumen h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.resumen p {
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+/* BOTONES */
+.boton {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  margin: 5px;
+}
+
+.boton:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.boton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* CONEXIÓN ARDUINO */
+.conectar {
+  background: #2563eb;
+  margin-top: 10px;
+  padding: 14px 24px;
+  font-size: 15px;
+  display: inline-block;
+}
+
+/* CONTADOR DE LUCES */
+.contador {
+  margin-top: 22px;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  display: inline-block;
+  font-size: 17px;
+  font-weight: bold;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* TARJETAS DE HABITACIONES */
+.habitaciones {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.tarjeta {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+  transition: 0.2s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icono {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.tarjeta p {
+  margin-bottom: 18px;
+  color: #64748b;
+}
+
+/* ESTADOS DE LAS LUCES */
+.encendida {
+  color: #16a34a;
+}
+
+.apagada {
+  color: #dc2626;
+}
+
+/* BOTÓN ENCENDER */
+.encender {
+  background: #16a34a;
+}
+
+/* BOTÓN APAGAR */
+.apagar {
+  background: #dc2626;
+}
+
+/* CONTENEDOR DE BOTONES */
+.acciones {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+  text-align: center;
+  margin-top: 45px;
+  padding: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 650px) {
+  .app {
+    padding: 15px;
+  }
+
+  .encabezado {
+    padding: 22px;
+  }
+
+  .encabezado h1 {
+    font-size: 23px;
+  }
+
+  .habitaciones {
+    grid-template-columns: 1fr;
+  }
+
+  .tarjeta {
+    padding: 22px;
+  }
+}
